@@ -1,9 +1,11 @@
 import { Link } from "react-router-dom";
 import logo from "../../images/logo.svg";
 
+import styles from "./Header.module.css";
+
 export default function Header() {
   return (
-    <header className="header">
+    <header className={styles.header}>
       <div className="container">
         <div className="header__inner">
           <img src={logo} alt="Ремонт ванных комнат" />
