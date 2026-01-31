@@ -4,4 +4,44 @@
   background-size: cover;
   background-position: center;
   min-height: 700px;
+  color: #ffffff;
+}
+
+.header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 215px;
+  background-color: #d0b194e5;
+}
+
+.menu__list {
+  display: flex;
+  gap: 27px;
+  font-size: 16px;
+}
+
+.menu__item {
+  transition: all 0.3s ease;
+}
+
+.menu__item:hover {
+  border-bottom: 1px solid #693030;
+}
+
+.title__container {
+  margin-top: 174px;
+  text-align: center;
+}
+
+.title {
+  font-family: "Montserrat", sans-serif;
+  font-size: 60px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.title__info {
+  margin-top: 10px;
+  font-size: 45px;
 }
