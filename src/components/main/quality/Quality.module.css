@@ -1,0 +1,51 @@
+.quality {
+  margin: 0 88px;
+}
+
+.info {
+  padding-top: 90px;
+  padding-bottom: 42px;
+  padding-left: 127px;
+  padding-right: 127px;
+  background-color: #f4e8da2e;
+  border-radius: 0 0 10px 10px;
+}
+
+.text_top {
+  margin-bottom: 40px;
+  color: #693030;
+  font-size: 17px;
+  line-height: 130%;
+}
+
+.title {
+  margin-bottom: 70px;
+  font-size: 55px;
+  line-height: 100%;
+}
+
+.menu__list {
+  display: inline-flex;
+  gap: 130px;
+  padding-top: 70px;
+  border-top: 1px solid #693030;
+}
+
+.menu__item {
+  max-width: 175px;
+}
+
+.item__title {
+  margin-bottom: 18px;
+  font-size: 40px;
+  line-height: 100%;
+}
+
+.item__text {
+  font-size: 18px;
+  line-height: 150%;
+}
+
+.item__text span {
+  font-weight: 900;
+}
