@@ -58,3 +58,10 @@ h6 {
   font-family: "Cormorant Garamond", serif;
   font-weight: 400;
 }
+
+.container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 215px;
+}
