@@ -1,0 +1,30 @@
+.types {
+  padding-top: 150px;
+}
+
+.title {
+  text-align: center;
+  padding-bottom: 20px;
+  margin-bottom: 120px;
+  font-size: 55px;
+  line-height: 100%;
+  position: relative;
+}
+
+.title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 198px;
+  height: 1px;
+  background-color: #693030;
+}
+
+.types__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+}

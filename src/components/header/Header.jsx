@@ -47,7 +47,7 @@ export default function Header() {
         </a>
       </div>
       <div className={styles.title__container}>
-        <h1 className={styles.title}>artistic</h1>
+        <h1 className={styles.title}>a r t i s t i c</h1>
         <h2 className={styles.title__info}>
           Бережный и аккуратный ремонт для вашей ванной
         </h2>
