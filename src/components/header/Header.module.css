@@ -39,9 +39,11 @@
   font-size: 60px;
   text-transform: uppercase;
   font-weight: 700;
+  color: #ffffff;
 }
 
 .title__info {
   margin-top: 10px;
   font-size: 45px;
+  color: #ffffff;
 }

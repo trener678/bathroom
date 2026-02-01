@@ -7,7 +7,7 @@ export default function Quality() {
         <p className={styles.text_top}>Почему выбирают нас</p>
         <h2 className={styles.title}>
           Мы работаем только в Санкт-Петербурге. Благодаря этому поддерживаем
-          качество и не распылемся
+          качество и не распыляемся
         </h2>
         <ul className={styles.menu__list}>
           <li className={styles.menu__item}>
